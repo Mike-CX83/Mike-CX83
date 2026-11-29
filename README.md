@@ -4,7 +4,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/mike-hankins-headshot.png" alt="Professional portrait of Mike Hankins" width="180">
 
-**Software engineering student · Registered nurse · AI integrations**  
+**Software engineering student · Registered nurse · AI integrations**<br>
 Tulsa, Oklahoma
 
 [LinkedIn](https://www.linkedin.com/in/mike-hankins-rn-63067685/) · [Email me](https://mail.google.com/mail/?view=cm&fs=1&to=mike%40cx83labs.com) · [Download my resume](https://github.com/Mike-CX83/Mike-CX83/raw/refs/heads/main/assets/mike-hankins-resume.pdf)
@@ -20,12 +20,37 @@ I'm Mike, a hospice registered nurse and software engineering student at [Atlas 
 | Area | Tools and experience |
 | :--- | :--- |
 | Frontend | JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS |
-| Backend and data | Node.js, Express, REST APIs, PostgreSQL, Prisma, Redis |
+| Backend and data | Python, FastAPI, Node.js, Express, REST APIs, PostgreSQL, SQLite, Prisma, Redis |
+| AI and automation | MCP integrations, PydanticAI, structured planning, workflow validation |
 | Development workflow | Git, GitHub, Docker, Jest, Vitest |
 | Healthcare | Hospice case management, clinical documentation review, QAPI, electronic medical records |
 | Professional focus | Software development, AI integration, healthcare workflows |
 
 ## Selected projects
+
+### RealtyFlight
+
+I built a drone mission prototype that turns a photography request into a structured plan, checks it against safety rules, and requires human approval before execution. A dashboard shows the proposed shots and validation results, while an audit log records the mission. This project combines AI planning, backend development, and systems design.
+
+<img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/realtyflight-dashboard.jpg" alt="RealtyFlight operator dashboard showing a proposed mission, safety checklist, capture steps, and the button to approve a simulated flight" width="320">
+
+**Stack:** Python · PydanticAI · FastAPI · WebSockets · SQLite · PX4/MAVSDK
+
+[Read the README](https://github.com/Mike-CX83/realtyflight/blob/main/README.md) · [View the project showcase source](https://github.com/Mike-CX83/realtyflight/blob/main/showcase/index.html)
+
+*Simulation prototype. The screenshot shows the operator review and approval screen for a simulated flight.*
+
+### Client Brand Studio
+
+I developed a local tool that helps turn approved artwork into a consistent brand package. It connects an AI host to Python tools through MCP, then builds logo exports, brand guides, and templates. I designed separate steps for technical checks, human approval, and release so the work stays traceable.
+
+<img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/client-brand-studio-preview.png" alt="Client Brand Studio output preview showing a generated CX83 Labs brand standards document with its palette, brand details, draft status, and logo" width="600">
+
+**Stack:** Python · MCP · Pillow · FontTools · ReportLab · SVG
+
+[Read the project README](https://github.com/Mike-CX83/Mike-CX83/blob/main/projects/client-brand-studio/README.md)
+
+*Local application in assisted trial. The image is an actual draft document generated for CX83 Labs.*
 
 ### CX83 Labs website
 
@@ -36,30 +61,6 @@ I built the website for my AI integration business using Next.js, TypeScript, an
 **Stack:** Next.js · React · TypeScript · Payload CMS · PostgreSQL
 
 [Read the README](https://github.com/Mike-CX83/cx83_webapp/blob/main/README.md) · [Visit the live website](https://cx83labs.com/)
-
-### React shopping app
-
-<img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/shopping.png" alt="Screenshot of the React shopping app homepage with its navigation and featured product cards" width="100%">
-
-I developed this shopping application from an Atlas School starter project. It includes product browsing, a cart, profile editing, and sample order history. I used Zustand for cart and profile state, React Query for product requests, and automated tests to check the interactions.
-
-**Stack:** React · TypeScript · Vite · Zustand · React Query · Tailwind CSS · Vitest
-
-[Read the README](https://github.com/Mike-CX83/week5_assignment/blob/main/README.md) · [View more screenshots](https://github.com/Mike-CX83/week5_assignment/tree/main/code/start/ecommerce-app/screenshots)
-
-*Course project running locally. This is a frontend demonstration with sample data, not a live store.*
-
-### Responsive React application
-
-<img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/responsive.png" alt="Screenshot of the responsive React application's home page in dark mode" width="100%">
-
-I built a three page React application with shared navigation, reusable components, and light and dark themes. The layouts adapt to desktop, tablet, and mobile screens. This project helped me practice organizing components and keeping navigation and styling consistent across pages.
-
-**Stack:** React · TypeScript · React Router · Tailwind CSS · shadcn/ui
-
-[Read the README](https://github.com/Mike-CX83/wd2100-wk-3/blob/main/README.md) · [View more screenshots](https://github.com/Mike-CX83/wd2100-wk-3/tree/main/screenshots)
-
-*Course project running locally. Screenshots include desktop, tablet, mobile, and both themes.*
 
 ## Resume
 
@@ -73,6 +74,6 @@ My current resume combines my software development education and projects with m
 
 I'm interested in software development, AI integration, and healthcare AI opportunities where my clinical background is useful.
 
-**Email:** `mike@cx83labs.com` · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=mike%40cx83labs.com)  
-**LinkedIn:** [Mike Hankins](https://www.linkedin.com/in/mike-hankins-rn-63067685/)  
+**Email:** `mike@cx83labs.com` · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=mike%40cx83labs.com)<br>
+**LinkedIn:** [Mike Hankins](https://www.linkedin.com/in/mike-hankins-rn-63067685/)<br>
 **GitHub:** [Mike-CX83](https://github.com/Mike-CX83)
