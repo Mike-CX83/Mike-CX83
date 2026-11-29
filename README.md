@@ -13,24 +13,24 @@ Tulsa, Oklahoma
 
 ## About me
 
-I'm Mike, a hospice registered nurse and software engineering student at [Atlas School](https://www.atlasschool.com/) in Tulsa. I build web applications, APIs, and AI integrations, and I'm especially interested in making complicated workflows easier to use. Nursing has taught me to pay attention to details, communicate clearly, and understand how a decision affects the people using a system. I also founded [CX83 Labs](https://cx83labs.com/), where I've worked on websites and practical AI integrations. My professional focus is software development and healthcare AI, where I can put my clinical experience and technical skills to work together.
+I'm Mike, a hospice RN & software engineering student at [Atlas School](https://www.atlasschool.com/) in Tulsa. I like figuring out how things work & building tools that make them easier to use. Through [CX83 Labs](https://cx83labs.com/), I've been working on websites, AI integrations, & my own software projects. I'm especially interested in bringing my nursing experience & technical skills together to build things people can actually use.
 
-## Skills and focus
+## Skills & interests
 
 | Area | Tools and experience |
 | :--- | :--- |
 | Frontend | JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS |
 | Backend and data | Python, FastAPI, Node.js, Express, REST APIs, PostgreSQL, SQLite, Prisma, Redis |
-| AI and automation | MCP integrations, PydanticAI, structured planning, workflow validation |
+| AI and automation | MCP integrations, PydanticAI, checking plans and workflows |
 | Development workflow | Git, GitHub, Docker, Jest, Vitest |
 | Healthcare | Hospice case management, clinical documentation review, QAPI, electronic medical records |
 | Professional focus | Software development, AI integration, healthcare workflows |
 
-## Selected projects
+## Projects I've been working on
 
 ### RealtyFlight
 
-I built a drone mission prototype that turns a photography request into a structured plan, checks it against safety rules, and requires human approval before execution. A dashboard shows the proposed shots and validation results, while an audit log records the mission. This project combines AI planning, backend development, and systems design.
+RealtyFlight is a project I've been working on that uses AI to plan drone photography for real estate. The AI puts a plan together, the system checks it, & a person has to approve it before it runs. I built a dashboard to review the plan & a log to keep track of what happens during the mission. It currently runs in simulation.
 
 <img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/realtyflight-dashboard.jpg" alt="RealtyFlight operator dashboard showing a proposed mission, safety checklist, capture steps, and the button to approve a simulated flight" width="320">
 
@@ -38,11 +38,11 @@ I built a drone mission prototype that turns a photography request into a struct
 
 [Read the README](https://github.com/Mike-CX83/realtyflight/blob/main/README.md) · [View the project showcase source](https://github.com/Mike-CX83/realtyflight/blob/main/showcase/index.html)
 
-*Simulation prototype. The screenshot shows the operator review and approval screen for a simulated flight.*
+*This screenshot shows the plan review & approval screen for a simulated flight.*
 
 ### Client Brand Studio
 
-I developed a local tool that helps turn approved artwork into a consistent brand package. It connects an AI host to Python tools through MCP, then builds logo exports, brand guides, and templates. I designed separate steps for technical checks, human approval, and release so the work stays traceable.
+I built Client Brand Studio to help organize the work that comes after creating a logo. It takes approved artwork & turns it into the different files, brand guides, & templates a business needs. It runs locally & connects to an AI assistant through MCP. I wanted the process to be repeatable, with clear checks & approval before a package gets released.
 
 <img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/client-brand-studio-preview.png" alt="Client Brand Studio output preview showing a generated CX83 Labs brand standards document with its palette, brand details, draft status, and logo" width="600">
 
@@ -50,13 +50,13 @@ I developed a local tool that helps turn approved artwork into a consistent bran
 
 [Read the project README](https://github.com/Mike-CX83/Mike-CX83/blob/main/projects/client-brand-studio/README.md)
 
-*Local application in assisted trial. The image is an actual draft document generated for CX83 Labs.*
+*This is a draft brand guide the tool generated for CX83 Labs. The application is an early version that runs locally on Mac.*
 
 ### CX83 Labs website
 
 <a href="https://cx83labs.com/"><img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/cx83-website.jpg" alt="Screenshot of the live CX83 Labs homepage, showing its navigation, illuminated blue logo, and business integration introduction" width="100%"></a>
 
-I built the website for my AI integration business using Next.js, TypeScript, and Payload CMS. It brings together service information, project pages, editable content, a contact form, and a visitor assistant. This project gave me experience connecting a public website to a content system and AI tools around an actual business need.
+This is the website I built for [CX83 Labs](https://cx83labs.com/). It has information about my work, project pages, a contact form, & an AI assistant. I used Next.js, TypeScript, & Payload CMS so I can update the content without going back into the code for every change.
 
 **Stack:** Next.js · React · TypeScript · Payload CMS · PostgreSQL
 
@@ -64,7 +64,7 @@ I built the website for my AI integration business using Next.js, TypeScript, an
 
 ## Resume
 
-My current resume combines my software development education and projects with my nursing and clinical leadership experience. I'm pursuing my diploma in Full Stack Development at Atlas School, with expected completion in April 2027.
+This is my Week 2 draft resume. It covers my nursing experience, what I'm learning at Atlas, & the projects I've been building. I'm working toward my diploma in Full Stack Development, with expected graduation in April 2027.
 
 **[Download my resume as a PDF](https://github.com/Mike-CX83/Mike-CX83/raw/refs/heads/main/assets/mike-hankins-resume.pdf)** · [View the PDF](https://github.com/Mike-CX83/Mike-CX83/blob/main/assets/mike-hankins-resume.pdf)
 
@@ -72,7 +72,7 @@ My current resume combines my software development education and projects with m
 
 ## Contact
 
-I'm interested in software development, AI integration, and healthcare AI opportunities where my clinical background is useful.
+I'm looking for opportunities in software development & AI integration, especially where I can also use my nursing background.
 
 **Email:** `mike@cx83labs.com` · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=mike%40cx83labs.com)<br>
 **LinkedIn:** [Mike Hankins](https://www.linkedin.com/in/mike-hankins-rn-63067685/)<br>
