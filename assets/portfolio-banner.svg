@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">Mike Hankins</title>
+  <desc id="desc">Software development, healthcare, and AI integration. Tulsa, Oklahoma.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1428"/><stop offset="1" stop-color="#142b4c"/></linearGradient></defs>
+  <rect width="1200" height="220" rx="12" fill="url(#bg)"/>
+  <path d="M895 0V220M975 0V220M1055 0V220M1135 0V220M850 55H1200M850 110H1200M850 165H1200" stroke="#295580" stroke-opacity=".45"/>
+  <path d="M895 165H975V110H1055V55H1200" fill="none" stroke="#52b8ff" stroke-width="3"/>
+  <circle cx="975" cy="165" r="6" fill="#52b8ff"/><circle cx="1055" cy="110" r="6" fill="#52b8ff"/>
+  <rect x="48" y="44" width="4" height="132" rx="2" fill="#52b8ff"/>
+  <text x="78" y="85" fill="#8ccfff" font-family="Arial, sans-serif" font-size="18" letter-spacing="3">CLINICAL EXPERIENCE. PRACTICAL SOFTWARE.</text>
+  <text x="75" y="140" fill="#f5f8ff" font-family="Arial, sans-serif" font-weight="700" font-size="48">Mike Hankins</text>
+  <text x="78" y="177" fill="#bdcee3" font-family="Arial, sans-serif" font-size="21">Software development · Healthcare · AI integration</text>
+</svg>
