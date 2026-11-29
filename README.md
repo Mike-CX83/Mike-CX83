@@ -7,7 +7,7 @@
 **Software engineering student · Registered nurse · AI integrations**  
 Tulsa, Oklahoma
 
-[LinkedIn](https://www.linkedin.com/in/mike-hankins-rn-63067685/) · [Email me](mailto:mike.hankins.rn@gmail.com) · [Download my resume](https://github.com/Mike-CX83/Mike-CX83/raw/refs/heads/main/assets/mike-hankins-resume.pdf)
+[LinkedIn](https://www.linkedin.com/in/mike-hankins-rn-63067685/) · [Email me](https://mail.google.com/mail/?view=cm&fs=1&to=mike.hankins.rn%40gmail.com) · [Download my resume](https://github.com/Mike-CX83/Mike-CX83/raw/refs/heads/main/assets/mike-hankins-resume.pdf)
 
 <br clear="all">
 
@@ -73,6 +73,6 @@ My current resume combines my software development education and projects with m
 
 I'm interested in software development, AI integration, and healthcare AI opportunities where my clinical background is useful.
 
-**Email:** [mike.hankins.rn@gmail.com](mailto:mike.hankins.rn@gmail.com)  
+**Email:** `mike.hankins.rn@gmail.com` · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=mike.hankins.rn%40gmail.com)  
 **LinkedIn:** [Mike Hankins](https://www.linkedin.com/in/mike-hankins-rn-63067685/)  
 **GitHub:** [Mike-CX83](https://github.com/Mike-CX83)
