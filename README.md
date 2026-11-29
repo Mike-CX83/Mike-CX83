@@ -1,19 +1,19 @@
 <img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/portfolio-banner.svg" alt="Mike Hankins. Software development, healthcare, and AI integration." width="100%">
 
-<img align="right" src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/mike-hankins-headshot.png" alt="Professional portrait of Mike Hankins" width="180">
-
 # Mike Hankins, RN
+
+<img align="right" src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/mike-hankins-headshot.png" alt="Professional portrait of Mike Hankins" width="180">
 
 **Software engineering student · Registered nurse · AI integrations**  
 Tulsa, Oklahoma
 
 [LinkedIn](https://www.linkedin.com/in/mike-hankins-rn-63067685/) · [Email me](mailto:mike.hankins.rn@gmail.com) · [Download my resume](https://github.com/Mike-CX83/Mike-CX83/raw/refs/heads/main/assets/mike-hankins-resume.pdf)
 
+<br clear="all">
+
 ## About me
 
 I'm Mike, a hospice registered nurse and software engineering student at [Atlas School](https://www.atlasschool.com/) in Tulsa. I build web applications, APIs, and AI integrations, and I'm especially interested in making complicated workflows easier to use. Nursing has taught me to pay attention to details, communicate clearly, and understand how a decision affects the people using a system. I also founded [CX83 Labs](https://cx83labs.com/), where I've worked on websites and practical AI integrations. My professional focus is software development and healthcare AI, where I can put my clinical experience and technical skills to work together.
-
-<br clear="all">
 
 ## Skills and focus
 
