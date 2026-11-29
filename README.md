@@ -64,11 +64,11 @@ This is the website I built for [CX83 Labs](https://cx83labs.com/). It has infor
 
 ## Resume
 
-This is my Week 2 draft resume. It covers my nursing experience, what I'm learning at Atlas, & the projects I've been building. I'm working toward my diploma in Full Stack Development, with expected graduation in April 2027.
+This is my revised resume draft. It covers my nursing experience, what I'm learning at Atlas, & the projects I've been building. I'm working toward my diploma in Full Stack Development, with expected graduation in April 2027.
 
 **[Download my resume as a PDF](https://github.com/Mike-CX83/Mike-CX83/raw/refs/heads/main/assets/mike-hankins-resume.pdf)** · [View the PDF](https://github.com/Mike-CX83/Mike-CX83/blob/main/assets/mike-hankins-resume.pdf)
 
-*Current version: PD1100 Week 2 resume draft, November 2026.*
+*Current version: PD1100 draft revised after instructor feedback, November 2026.*
 
 ## Contact
 
