@@ -23,7 +23,7 @@ I'm Mike, a hospice RN & software engineering student at [Atlas School](https://
 | Backend and data | Python, FastAPI, Node.js, Express, REST APIs, PostgreSQL, SQLite, Prisma, Redis |
 | AI and automation | MCP integrations, PydanticAI, checking plans and workflows |
 | Development workflow | Git, GitHub, Docker, Jest, Vitest |
-| Healthcare | Hospice case management, clinical documentation review, QAPI, electronic medical records |
+| Healthcare | Director of Clinical Services, hospice case management, clinical documentation review, QAPI, electronic medical records |
 | Professional focus | Software development, AI integration, healthcare workflows |
 
 ## Projects I've been working on
