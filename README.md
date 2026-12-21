@@ -1,15 +1,3 @@
-## Featured project: Oklahoma Psychedelic Collective
-
-I volunteer with the Oklahoma Psychedelic Collective (OPC) in Oklahoma. I built this front-end redesign to make it easier to explore events, meet the people behind OPC, volunteer, and donate. The walkthrough shows the redesign preview; the WordPress rollout is still in progress.
-
-[![Oklahoma Psychedelic Collective website walkthrough, with screenshots of the homepage, Rooted education page, and volunteer page](assets/opc-portfolio.jpg)](assets/opc-scroll.mp4)
-
-**[Watch the scrolling website walkthrough (MP4)](assets/opc-scroll.mp4)** · [Visit OPC’s current site](https://okopc.org/)
-
-**Stack:** HTML · CSS animations · JavaScript · WordPress
-
----
-
 <img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/portfolio-banner.svg" alt="Mike Hankins. Software development, healthcare, and AI integration." width="100%">
 
 # Mike Hankins, RN
@@ -25,7 +13,7 @@ Tulsa, Oklahoma
 
 ## About me
 
-I'm Mike, a hospice RN & software engineering student at [Atlas School](https://www.atlasschool.com/) in Tulsa. I like figuring out how things work & building tools that make them easier to use. Through [CX83 Labs](https://cx83labs.com/), I've been working on websites, AI integrations, & my own software projects. I'm especially interested in bringing my nursing experience & technical skills together to build things people can actually use.
+I'm Mike, a hospice RN & software engineering student at [Atlas School](https://www.atlasschool.com/) in Tulsa. I like figuring out how things work & building tools that make them easier to use. Through CX83 Labs, I've been working on websites, AI integrations, & my own software projects. I'm especially interested in bringing my nursing experience & technical skills together to build things people can actually use.
 
 ## Skills & interests
 
@@ -38,7 +26,17 @@ I'm Mike, a hospice RN & software engineering student at [Atlas School](https://
 | Healthcare | Director of Clinical Services, hospice case management, clinical documentation review, QAPI, electronic medical records |
 | Professional focus | Software development, AI integration, healthcare workflows |
 
-## Projects I've been working on
+## Selected projects
+
+### Oklahoma Psychedelic Collective
+
+I volunteer with the Oklahoma Psychedelic Collective (OPC) in Oklahoma. I built this front-end redesign to make it easier to explore events, meet the people behind OPC, volunteer, and donate. The walkthrough shows the redesign preview; the WordPress rollout is still in progress.
+
+[![Oklahoma Psychedelic Collective website walkthrough, with screenshots of the homepage, Rooted education page, and volunteer page](assets/opc-portfolio.jpg)](assets/opc-scroll.mp4)
+
+**[Watch the scrolling website walkthrough (MP4)](assets/opc-scroll.mp4)** · [Visit OPC’s current site](https://okopc.org/)
+
+**Stack:** HTML · CSS animations · JavaScript · WordPress
 
 ### RealtyFlight
 
@@ -66,13 +64,13 @@ I built Client Brand Studio to help organize the work that comes after creating 
 
 ### CX83 Labs website
 
-<a href="https://cx83labs.com/"><img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/cx83-website.jpg" alt="Screenshot of the live CX83 Labs homepage, showing its navigation, illuminated blue logo, and business integration introduction" width="100%"></a>
+<img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/cx83-website.jpg" alt="Screenshot of the CX83 Labs homepage, showing its navigation, illuminated blue logo, and business integration introduction" width="100%">
 
-This is the website I built for [CX83 Labs](https://cx83labs.com/). It has information about my work, project pages, a contact form, & an AI assistant. I used Next.js, TypeScript, & Payload CMS so I can update the content without going back into the code for every change.
+This is the website I built for CX83 Labs. It has information about my work, project pages, a contact form, & an AI assistant. I used Next.js, TypeScript, & Payload CMS so I can update the content without going back into the code for every change.
 
 **Stack:** Next.js · React · TypeScript · Payload CMS · PostgreSQL
 
-[Read the README](https://github.com/Mike-CX83/cx83_webapp/blob/main/README.md) · [Visit the live website](https://cx83labs.com/)
+[Read the README](https://github.com/Mike-CX83/cx83_webapp/blob/main/README.md)
 
 ## Resume
 
