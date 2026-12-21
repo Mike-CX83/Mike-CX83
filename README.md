@@ -1,3 +1,15 @@
+## Featured project: Oklahoma Psychedelic Collective
+
+I volunteer with the Oklahoma Psychedelic Collective (OPC) in Oklahoma. I built this front-end redesign to make it easier to explore events, meet the people behind OPC, volunteer, and donate. The walkthrough shows the redesign preview; the WordPress rollout is still in progress.
+
+[![Oklahoma Psychedelic Collective website walkthrough, with screenshots of the homepage, Rooted education page, and volunteer page](assets/opc-portfolio.jpg)](assets/opc-scroll.mp4)
+
+**[Watch the scrolling website walkthrough (MP4)](assets/opc-scroll.mp4)** · [Visit OPC’s current site](https://okopc.org/)
+
+**Stack:** HTML · CSS animations · JavaScript · WordPress
+
+---
+
 <img src="https://raw.githubusercontent.com/Mike-CX83/Mike-CX83/main/assets/portfolio-banner.svg" alt="Mike Hankins. Software development, healthcare, and AI integration." width="100%">
 
 # Mike Hankins, RN
@@ -19,8 +31,8 @@ I'm Mike, a hospice RN & software engineering student at [Atlas School](https://
 
 | Area | Tools and experience |
 | :--- | :--- |
-| Frontend | JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS |
-| Backend and data | Python, FastAPI, Node.js, Express, REST APIs, PostgreSQL, SQLite, Prisma, Redis |
+| Frontend | JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS, responsive layouts and CSS animation |
+| Backend and data | Python, FastAPI, Node.js, Express, WordPress, REST APIs, PostgreSQL, SQLite, Prisma, Redis |
 | AI and automation | MCP integrations, PydanticAI, checking plans and workflows |
 | Development workflow | Git, GitHub, Docker, Jest, Vitest |
 | Healthcare | Director of Clinical Services, hospice case management, clinical documentation review, QAPI, electronic medical records |
