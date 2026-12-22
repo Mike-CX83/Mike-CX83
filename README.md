@@ -15,9 +15,9 @@ Tulsa, Oklahoma
 
 **I built and launched this WordPress redesign as a volunteer through CX83 Labs.** It brings together my work in hospice nursing, web design, and plant medicine advocacy. OPC needed a site that made it easier for people to find an event, meet the board, volunteer, or stay in the loop. I wanted it to feel like the community behind it.
 
-[![Watch the live OPC website walkthrough. The homepage at twilight, the Rooted forest, and the volunteer page.](assets/opc-live-walkthrough-cover.jpg)](assets/opc-live-website-walkthrough.mp4)
+[![Download the live OPC website walkthrough. The homepage at twilight, the Rooted forest, and the volunteer page.](assets/opc-live-walkthrough-cover.jpg)](https://github.com/Mike-CX83/Mike-CX83/raw/refs/heads/main/assets/opc-live-website-walkthrough.mp4)
 
-**[Watch the full walkthrough](assets/opc-live-website-walkthrough.mp4)** · [Visit the live website](https://okopc.org/) · [My OPC volunteer bio](https://okopc.org/opc-design/founders-and-board/mike-hankins/)
+**[Download the full walkthrough (MP4)](https://github.com/Mike-CX83/Mike-CX83/raw/refs/heads/main/assets/opc-live-website-walkthrough.mp4)** · [Visit the live website](https://okopc.org/) · [My OPC volunteer bio](https://okopc.org/opc-design/founders-and-board/mike-hankins/)
 
 - **Frontend:** Responsive HTML and CSS, SVG artwork and animation, and vanilla JavaScript for the interactive portraits and page controls.
 - **WordPress:** Packaged the redesign in a custom PHP plugin. Kept OPC’s Elementor contact workflow, Mailchimp list, and Stripe donation checkout connected.
