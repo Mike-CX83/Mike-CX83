@@ -11,6 +11,18 @@ Tulsa, Oklahoma
 
 <br clear="all">
 
+## Featured project: Oklahoma Psychedelic Collective
+
+**I built and launched this WordPress redesign as a volunteer through CX83 Labs.** It brings together my work in hospice nursing, web design, and plant medicine advocacy. OPC needed a site that made it easier for people to find an event, meet the board, volunteer, or stay in the loop. I wanted it to feel like the community behind it.
+
+[![Watch the live OPC website walkthrough. The homepage at twilight, the Rooted forest, and the volunteer page.](assets/opc-live-walkthrough-cover.jpg)](assets/opc-live-website-walkthrough.mp4)
+
+**[Watch the full walkthrough](assets/opc-live-website-walkthrough.mp4)** · [Visit the live website](https://okopc.org/) · [My OPC volunteer bio](https://okopc.org/opc-design/founders-and-board/mike-hankins/)
+
+- **Frontend:** Responsive HTML and CSS, SVG artwork and animation, and vanilla JavaScript for the interactive portraits and page controls.
+- **WordPress:** Packaged the redesign in a custom PHP plugin. Kept OPC’s Elementor contact workflow, Mailchimp list, and Stripe donation checkout connected.
+- **What to watch for:** Flip-open team bios, the animated Rooted forest, the newsletter archive, and the little heartbeat I hid in the Donate button.
+
 ## About me
 
 I'm Mike, a hospice RN & software engineering student at [Atlas School](https://www.atlasschool.com/) in Tulsa. I like figuring out how things work & building tools that make them easier to use. Through CX83 Labs, I've been working on websites, AI integrations, & my own software projects. I'm especially interested in bringing my nursing experience & technical skills together to build things people can actually use.
@@ -27,16 +39,6 @@ I'm Mike, a hospice RN & software engineering student at [Atlas School](https://
 | Professional focus | Software development, AI integration, healthcare workflows |
 
 ## Selected projects
-
-### Oklahoma Psychedelic Collective
-
-I volunteer with the Oklahoma Psychedelic Collective (OPC) in Oklahoma. I built this front-end redesign to make it easier to explore events, meet the people behind OPC, volunteer, and donate. The walkthrough shows the redesign preview; the WordPress rollout is still in progress.
-
-[![Oklahoma Psychedelic Collective website walkthrough, with screenshots of the homepage, Rooted education page, and volunteer page](assets/opc-portfolio.jpg)](assets/opc-scroll.mp4)
-
-**[Watch the scrolling website walkthrough (MP4)](assets/opc-scroll.mp4)** · [Visit OPC’s current site](https://okopc.org/)
-
-**Stack:** HTML · CSS animations · JavaScript · WordPress
 
 ### RealtyFlight
 
